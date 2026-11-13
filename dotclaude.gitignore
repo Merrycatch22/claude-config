@@ -1,0 +1,13 @@
+# Ignore everything by default. ~/.claude holds transcripts, caches,
+# plugin data, and credentials that must never be committed.
+/*
+
+# Track only hand-maintained config
+!/.gitignore
+!/CLAUDE.md
+!/settings.json
+!/templates/
+!/skills/
+/skills/synced/
+!/agents/
+!/commands/
