@@ -20,7 +20,7 @@ Templates for these documents live in `~/.claude/templates/`: `spec.md`, `design
 
 When a local spec or doc is also published (a wiki, Confluence, Notion, or similar), the local file is the source of truth. The published page is a digest for other people: link the source at the top, rewrite for a reader who has not seen the repo, and drop agent-only material such as next steps and file layouts. Ask where to publish it.
 
-House style wins: when a related doc or template exists in the same repo or wiki space, read one and follow its shape over these rules and templates.
+House style wins on layout and naming when the related doc or template comes from someone else: a team repo, a shared wiki space, or, for a new repo, the team's main repo. Match its section order and naming, add sections the doc needs, and drop ones it doesn't. In my personal wiki space and in repos only I write in, use my templates instead of copying my earlier docs.
 
 # Subagents
 
