@@ -2,6 +2,7 @@
   "permissions": {
     "defaultMode": "acceptEdits",
     "allow": [
+      "Read(~/.claude/templates/**)",
       "Bash(git status *)",
       "Bash(git status)",
       "Bash(git log *)",
@@ -16,7 +17,24 @@
       "Bash(ls)",
       "Bash(pwd)",
       "Bash(wc *)",
-      "Bash(which *)"
+      "Bash(which *)",
+      "PowerShell(git status *)",
+      "PowerShell(git status)",
+      "PowerShell(git log *)",
+      "PowerShell(git log)",
+      "PowerShell(git diff *)",
+      "PowerShell(git diff)",
+      "PowerShell(git show *)",
+      "PowerShell(git blame *)",
+      "PowerShell(git remote -v)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Get-ChildItem)",
+      "PowerShell(Get-Content *)",
+      "PowerShell(Get-Item *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(Get-Location)",
+      "PowerShell(Set-Location *)",
+      "PowerShell(Select-String *)"
     ],
     "additionalDirectories": []
   }

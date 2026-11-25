@@ -8,7 +8,7 @@ Shared Claude Code config that holds no employer or machine details. Each machin
 
 - `voice.md`: writing voice, publishing rule, and subagent rules.
 - `templates/`: spec, design, readme, and handoff templates.
-- `settings.example.json`: starter permissions (accept edits, read-only git and shell commands). Merge into `~/.claude/settings.json`; do not overwrite it.
+- `settings.example.json`: starter permissions (accept edits, template reads, read-only git and shell commands for Bash and PowerShell). Merge into `~/.claude/settings.json`; do not overwrite it. A command that changes directory and then runs something else (`Set-Location x; git status`) still prompts whatever the rules say, so use absolute paths or `git -C <path>` instead.
 - `dotclaude.gitignore`: allowlist `.gitignore` for versioning `~/.claude` itself. It tracks only hand-written config and ignores transcripts, caches, and credentials.
 
 ## Install
